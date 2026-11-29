@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pethikada</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="nav-inner">
+      <a class="logo" href="index.html">Pethikada</a>
+      <button class="nav-toggle" aria-label="Toggle menu">&#9776;</button>
+      <nav class="main-nav">
+        <a href="index.html" id="nav-drawings">Art</a>
+        <a href="about.html">About</a>
+        <a href="store.html" id="nav-store">Store</a>
+      </nav>
+    </div>
+  </header>
+
+  <div class="wrap piece-back">
+    <a href="#" id="back-link">&larr; Back</a>
+  </div>
+
+  <section class="piece-detail wrap">
+    <div class="piece-gallery">
+      <div class="piece-main-frame">
+        <img id="piece-main-image" src="" alt="">
+      </div>
+      <div class="piece-thumbs" id="piece-thumbs"></div>
+    </div>
+
+    <div class="piece-info">
+      <h1 id="piece-title"></h1>
+      <div class="piece-tags" id="piece-tags"></div>
+      <ul class="piece-meta" id="piece-meta"></ul>
+      <p class="piece-description" id="piece-description"></p>
+      <div id="piece-purchase"></div>
+    </div>
+  </section>
+
+  <div class="section-heading">
+    <h2>You May Also Like</h2>
+  </div>
+  <div class="gallery-grid" id="related-grid"></div>
+
+  <footer class="site-footer">
+    <div>&copy; 2026 Pethikada. All artwork &copy; Kanish Gama. No unauthorised reproduction.</div>
+    <div class="footer-links"><a href="https://instagram.com" target="_blank" rel="noopener">Instagram</a></div>
+  </footer>
+
+  <script src="js/artworks.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/piece.js"></script>
+</body>
+</html>
